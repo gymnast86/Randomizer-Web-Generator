@@ -387,7 +387,6 @@ namespace TPRandomizer
                                 (shuffledExit.GetEntranceType() != EntranceType.Boss)
                                 && (shuffledExit.GetEntranceType() != EntranceType.Boss_Reverse)
                                 && (shuffledExit.GetEntranceType() != EntranceType.Boss_Exit)
-                                // && (shuffledExit.GetEntranceType() == EntranceType.Dungeon || shuffledExit.GetEntranceType() == EntranceType.Dungeon_Reverse)
                             )
                         )
                         {
@@ -447,8 +446,6 @@ namespace TPRandomizer
 
             // Any additional logic or special cases should be handled here
             ShuffleSpecialEntrances();
-
-            Console.WriteLine("Spawn is: " + startingRoom);
 
             // Validate the world one last time to ensure that everything went okay
             err = ValidateWorld();
